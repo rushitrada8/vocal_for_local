@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "701289864919",
+    "project_id": "vocal-91650",
+    "storage_bucket": "vocal-91650.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:701289864919:android:80464e3488ca5bb09eda92",
+        "android_client_info": {
+          "package_name": "com.example.vocal_for_local"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB035nJxxvZC8lmHlLmxq-Ch6nJD4PUDeA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
